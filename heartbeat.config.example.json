@@ -1,0 +1,14 @@
+{
+  "project_dir": "/path/to/your/project",
+  "heartbeat_file": "HEARTBEAT.md",
+  "state_file": "heartbeat_state.json",
+  "runs_log": "heartbeat_runs.jsonl",
+  "results_log": "heartbeat_results.jsonl",
+  "temp_dir": "/tmp/heartbeat",
+  "pid_file": "/tmp/heartbeat.pid",
+  "pause_file": "~/.heartbeat-pause",
+  "active_hours": [8, 22],
+  "max_tasks_per_run": 3,
+  "default_target_session": "my-claude-session",
+  "stagger_secs": 2
+}

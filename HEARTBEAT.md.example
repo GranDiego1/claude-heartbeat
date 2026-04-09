@@ -1,0 +1,27 @@
+# Heartbeat
+
+tasks:
+
+- name: overdue-tasks
+  interval: 2h
+  action: alert
+  prompt: "Read TODO.md. Flag any task past its due date or due today."
+
+- name: unprocessed-inbox
+  interval: 2h
+  action: do
+  prompt: "Check the inbox/ folder. If any unprocessed files exist, summarize and file them."
+
+- name: disk-space
+  interval: 12h
+  type: system
+  prompt: "df -h / | awk 'NR==2{print $5}'"
+
+# Notes
+
+- Add your own tasks above. Each needs: name, interval, prompt.
+- action: "alert" (default) reports findings. "do" takes autonomous action.
+- type: "system" runs the prompt as a shell command, no LLM needed.
+- Set enabled: false to pause a task without removing it.
+- Set expires: 2026-12-31 for temporary tasks.
+- If nothing needs attention, reply HEARTBEAT_OK.

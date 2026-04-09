@@ -1,0 +1,15 @@
+# Local config (contains paths, channel IDs, etc.)
+heartbeat.config.json
+
+# State and logs (generated at runtime)
+heartbeat_state.json
+*.jsonl
+logs/
+
+# System
+.DS_Store
+__pycache__/
+*.pyc
+
+# Temp files
+/tmp/
