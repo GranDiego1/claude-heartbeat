@@ -31,7 +31,7 @@ from pathlib import Path
 
 # ── Config loading ────────────────────────────────────────────────────
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
 CONFIG_FILE = os.path.join(SCRIPT_DIR, "heartbeat.config.json")
 
 def load_config():
